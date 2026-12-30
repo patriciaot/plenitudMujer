@@ -1,6 +1,7 @@
 :root {
-    --primary-color: #BA6E4A;
-    --secondary-color: #FBFBF9;
+    --primary: #BA6E4A;
+    --primary-hover: #A35E3A;
+    --secondary: #FBFBF9;
     --background: #FBF8F7;
     --navbar: #FBF7F4;
     --body-text: #492212;
@@ -26,7 +27,7 @@ body{
 .navbar-toggler {
     background-color: transparent;
     border-radius: 0.5rem;
-    color: var(--primary-color);
+    color: var(--primary);
     justify-self: start;
     transition: background-color .2s ease, color .2s ease;
 }
@@ -40,8 +41,8 @@ body{
 
 .navbar-toggler:hover,
 .navbar-toggler:focus-visible {
-    background-color: var(--primary-color);
-    color: var(--secondary-color);
+    background-color: var(--primary);
+    color: var(--secondary);
 }
 
 
@@ -69,7 +70,7 @@ body{
 }
 
 .btn-close{
-    background-color: var(--primary-color);
+    background-color: var(--primary);
 }
 
 .navbar-nav{
@@ -98,7 +99,6 @@ body{
     flex-shrink: 0;
 }
 
-/* Submenú "Acerca de" */
 .nav-submenu {
     width: 100%;
 }
@@ -129,7 +129,6 @@ body{
     transform: rotate(180deg);
 }
 
-
 .submenu-list {
     list-style: none;
     margin: 0;
@@ -139,4 +138,23 @@ body{
 .drawer-line {
     position: relative;
     bottom: 8%;
+}
+
+.navbar-footer{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: var(--bs-drawer-padding-y) var(--bs-drawer-padding-x);
+}
+
+.main-button{
+    border: none;
+    border-radius: 37px;
+    background: var(--primary, #BA6E4A);
+    box-shadow: 0 8px 24px 0 rgba(186, 110, 74, 0.40);
+    padding: 15px;
+}
+
+.main-button:hover{
+    background: var(--primary-hover, #A35E3A);
 }
